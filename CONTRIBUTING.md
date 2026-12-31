@@ -2,18 +2,6 @@
 
 Thanks for your interest in this project. We welcome and encourage all kinds of contribution to the project, not only code. This includes bug reports, user experience feedback, assistance in reproducing issues and more.
 
-## Project description
-
-Eclipse Build-openj9, a part of Eclipse OpenJ9 project, is a type scripted github action to build openj9 JDK.
-
-* https://projects.eclipse.org/projects/technology.openj9
-
-## Developing locally
-
-* git clone the repo
-* npm install
-* start developing!
-
 ## Developer resources
 
 Information regarding source code management, builds, coding standards, and
